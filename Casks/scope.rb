@@ -1,9 +1,9 @@
 cask "scope" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.28"
-  sha256 arm:   "e7ed1f92df2609fbfed6bc89b2ef3fe43b539ad8e471333efd699d2054524ede",
-         intel: "65527166a43de39c6bf5f5e1570b927a0c073dd4d0a3d37b6bd254d2eb6ddb32"
+  version "0.1.29"
+  sha256 arm:   "2bb77f54c049acdc6ca7c9c06dff6ec2cebf5aeca605a41a8999fa535687feb1",
+         intel: "a1b82dcb35bac8935ab4f3ac699aef5699b74dbd1c14f8ea7981e61a7af0e216"
 
   url "https://github.com/mdhedayet/scope-releases/releases/download/v#{version}/Scope-#{version}-#{arch}.dmg"
   name "Scope"
